@@ -173,6 +173,8 @@ endmodule
 
 
 ## Simulation Results
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5ad44b8d-2a7d-43d2-b661-cb0faa5713c7" />
+
 
 
 
